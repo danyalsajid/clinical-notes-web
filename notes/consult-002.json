@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "PATIENT_ID": "P002",
+    "DATE": "2026-10-21",
+    "TYPE": "Telephone consultation"
+  },
+  "transcript": [
+    {
+      "id": 1,
+      "speaker": "DOCTOR",
+      "text": "Good morning, it's the GP calling. Is that [PERSON_1]?"
+    },
+    {
+      "id": 2,
+      "speaker": "PATIENT",
+      "text": "Yes, speaking. Thanks for calling back."
+    },
+    {
+      "id": 3,
+      "speaker": "DOCTOR",
+      "text": "Before we start, can you confirm your date of birth and first line of your address?"
+    },
+    {
+      "id": 4,
+      "speaker": "PATIENT",
+      "text": "[DATE_1], and it's 14 Elm Grove, LS6 2AB."
+    },
+    {
+      "id": 5,
+      "speaker": "DOCTOR",
+      "text": "Thank you. And is [PHONE_NUMBER_1] still the best number to reach you?"
+    },
+    {
+      "id": 6,
+      "speaker": "PATIENT",
+      "text": "Yes, that's my mobile."
+    },
+    {
+      "id": 7,
+      "speaker": "DOCTOR",
+      "text": "How can I help today?"
+    },
+    {
+      "id": 8,
+      "speaker": "PATIENT",
+      "text": "I've been going to the toilet constantly since Sunday, and it really stings when I pass water."
+    },
+    {
+      "id": 9,
+      "speaker": "DOCTOR",
+      "text": "That sounds uncomfortable. Have you noticed any blood in your urine?"
+    },
+    {
+      "id": 10,
+      "speaker": "PATIENT",
+      "text": "No blood. It's a bit cloudy and smells stronger than usual though."
+    },
+    {
+      "id": 11,
+      "speaker": "DOCTOR",
+      "text": "Any pain in your back or sides, or have you felt feverish?"
+    },
+    {
+      "id": 12,
+      "speaker": "PATIENT",
+      "text": "No back pain. I don't think I've had a fever."
+    },
+    {
+      "id": 13,
+      "speaker": "DOCTOR",
+      "text": "Any nausea or vomiting?"
+    },
+    {
+      "id": 14,
+      "speaker": "PATIENT",
+      "text": "No, I'm eating and drinking normally."
+    },
+    {
+      "id": 15,
+      "speaker": "DOCTOR",
+      "text": "Have you had anything like this before?"
+    },
+    {
+      "id": 16,
+      "speaker": "PATIENT",
+      "text": "Once, about two years ago. My husband [PERSON_2] drove me to the walk-in centre and antibiotics cleared it up quickly."
+    },
+    {
+      "id": 17,
+      "speaker": "DOCTOR",
+      "text": "Is there any chance you could be pregnant?"
+    },
+    {
+      "id": 18,
+      "speaker": "PATIENT",
+      "text": "No, I went through the menopause a few years ago. I'm 58."
+    },
+    {
+      "id": 19,
+      "speaker": "DOCTOR",
+      "text": "Do you take any regular medicines?"
+    },
+    {
+      "id": 20,
+      "speaker": "PATIENT",
+      "text": "Amlodipine for my blood pressure, that's all."
+    },
+    {
+      "id": 21,
+      "speaker": "DOCTOR",
+      "text": "And any allergies?"
+    },
+    {
+      "id": 22,
+      "speaker": "PATIENT",
+      "text": "No allergies that I know of."
+    },
+    {
+      "id": 23,
+      "speaker": "DOCTOR",
+      "text": "Since this is a phone call I can't examine you, but your symptoms sound like a simple urine infection."
+    },
+    {
+      "id": 24,
+      "speaker": "DOCTOR",
+      "text": "I'd like you to drop a urine sample at the surgery today so we can send it to the lab."
+    },
+    {
+      "id": 25,
+      "speaker": "DOCTOR",
+      "text": "I'll also send a prescription for nitrofurantoin to your usual pharmacy. Take it for three days."
+    },
+    {
+      "id": 26,
+      "speaker": "DOCTOR",
+      "text": "Drink plenty of water, and you can take paracetamol for the discomfort."
+    },
+    {
+      "id": 27,
+      "speaker": "DOCTOR",
+      "text": "If you develop a high temperature, pain in your back or sides, or start vomiting, please call us straight away or contact 111."
+    },
+    {
+      "id": 28,
+      "speaker": "DOCTOR",
+      "text": "We'll ring you if the urine result shows the antibiotic needs changing."
+    },
+    {
+      "id": 29,
+      "speaker": "PATIENT",
+      "text": "Lovely, thank you doctor."
+    }
+  ],
+  "note": {
+    "subjective": [
+      {
+        "text": "Twisted ankle playing football yesterday; swelling",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "text": "Able to weight-bear but painful; no crack heard",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "text": "Past medical history of urinary tract infection 2 years ago",
+        "sources": [
+          16
+        ]
+      },
+      {
+        "text": "Menopause at age 58, taking amlodipine for blood pressure",
+        "sources": [
+          18
+        ]
+      },
+      {
+        "text": "No known allergies",
+        "sources": [
+          22
+        ]
+      }
+    ],
+    "objective": [],
+    "assessment": [
+      {
+        "text": "Urine infection suspected",
+        "sources": [
+          23
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "text": "Nitrofurantoin for 3 days",
+        "sources": [
+          25
+        ]
+      },
+      {
+        "text": "Paracetamol as needed",
+        "sources": [
+          26
+        ]
+      },
+      {
+        "text": "Drink plenty of water",
+        "sources": [
+          26
+        ]
+      }
+    ]
+  }
+}

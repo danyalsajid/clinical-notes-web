@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "PATIENT_ID": "P001",
+    "DATE": "2026-11-25",
+    "TYPE": "Face-to-face GP appointment"
+  },
+  "transcript": [
+    {
+      "id": 1,
+      "speaker": "DOCTOR",
+      "text": "Hello again, [PERSON_1]. I see you were in last month with tonsillitis. How did that go?"
+    },
+    {
+      "id": 2,
+      "speaker": "PATIENT",
+      "text": "The throat got better after the antibiotics, thanks. But now I've got this cough that won't shift."
+    },
+    {
+      "id": 3,
+      "speaker": "DOCTOR",
+      "text": "How long have you had the cough?"
+    },
+    {
+      "id": 4,
+      "speaker": "PATIENT",
+      "text": "About three weeks. It started with a cold."
+    },
+    {
+      "id": 5,
+      "speaker": "DOCTOR",
+      "text": "Are you bringing anything up when you cough?"
+    },
+    {
+      "id": 6,
+      "speaker": "PATIENT",
+      "text": "A little bit of clear phlegm in the mornings. Nothing coloured."
+    },
+    {
+      "id": 7,
+      "speaker": "DOCTOR",
+      "text": "Have you coughed up any blood?"
+    },
+    {
+      "id": 8,
+      "speaker": "PATIENT",
+      "text": "No, never."
+    },
+    {
+      "id": 9,
+      "speaker": "DOCTOR",
+      "text": "Any shortness of breath, wheezing, or chest pain?"
+    },
+    {
+      "id": 10,
+      "speaker": "PATIENT",
+      "text": "I get a bit wheezy at night sometimes, but no chest pain."
+    },
+    {
+      "id": 11,
+      "speaker": "DOCTOR",
+      "text": "Any fevers, night sweats, or weight loss?"
+    },
+    {
+      "id": 12,
+      "speaker": "PATIENT",
+      "text": "No fevers now. No sweats or weight loss."
+    },
+    {
+      "id": 13,
+      "speaker": "DOCTOR",
+      "text": "Do you smoke?"
+    },
+    {
+      "id": 14,
+      "speaker": "PATIENT",
+      "text": "No, I've never smoked."
+    },
+    {
+      "id": 15,
+      "speaker": "DOCTOR",
+      "text": "Still just on the contraceptive pill?"
+    },
+    {
+      "id": 16,
+      "speaker": "PATIENT",
+      "text": "Yes, that's all."
+    },
+    {
+      "id": 17,
+      "speaker": "DOCTOR",
+      "text": "And still allergic to penicillin, I assume."
+    },
+    {
+      "id": 18,
+      "speaker": "PATIENT",
+      "text": "Yes, that hasn't changed."
+    },
+    {
+      "id": 19,
+      "speaker": "DOCTOR",
+      "text": "Let me examine you. Your temperature is normal today at 36.8."
+    },
+    {
+      "id": 20,
+      "speaker": "DOCTOR",
+      "text": "Your oxygen level is 98 percent, which is good."
+    },
+    {
+      "id": 21,
+      "speaker": "DOCTOR",
+      "text": "I can hear a very faint wheeze at the end of breathing out, but no crackles."
+    },
+    {
+      "id": 22,
+      "speaker": "DOCTOR",
+      "text": "This is most likely a post-viral cough, where the airways stay irritated after a cold. It can last up to eight weeks."
+    },
+    {
+      "id": 23,
+      "speaker": "DOCTOR",
+      "text": "Because of the wheeze, I'd like you to try a blue reliever inhaler, salbutamol, two puffs when needed."
+    },
+    {
+      "id": 24,
+      "speaker": "DOCTOR",
+      "text": "I'll ask the nurse to show you how to use it properly before you leave."
+    },
+    {
+      "id": 25,
+      "speaker": "DOCTOR",
+      "text": "If the cough isn't better in four weeks, or you cough up blood, get breathless, or lose weight, come back and we'll arrange a chest X-ray."
+    },
+    {
+      "id": 26,
+      "speaker": "PATIENT",
+      "text": "That's reassuring, thanks."
+    }
+  ],
+  "note": {
+    "subjective": [
+      {
+        "text": "Previous tonsillitis; no new symptoms",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "objective": [
+      {
+        "text": "Normal temperature (36.8°C)",
+        "sources": [
+          19
+        ]
+      },
+      {
+        "text": "Oxygen level 98%",
+        "sources": [
+          20
+        ]
+      },
+      {
+        "text": "Faint wheeze at end of breathing out",
+        "sources": [
+          21
+        ]
+      }
+    ],
+    "assessment": [
+      {
+        "text": "Post-viral cough; likely to last up to eight weeks",
+        "sources": [
+          22
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "text": "Salbutamol blue reliever inhaler, two puffs as needed",
+        "sources": [
+          23
+        ]
+      },
+      {
+        "text": "Follow-up in four weeks if symptoms persist or worsen",
+        "sources": [
+          25
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "PATIENT_ID": "P001",
+    "DATE": "2026-10-14",
+    "TYPE": "Face-to-face GP appointment"
+  },
+  "results": {
+    "subjective": [
+      {
+        "text": "Sore throat for 4 days; worsening",
+        "sources": [
+          4
+        ],
+        "status": "✅",
+        "score": 0.8588634722128257,
+        "reason": "supported"
+      },
+      {
+        "text": "No past medical history; regular medications (contraceptive pill); no known allergies (penicillin allergy noted)",
+        "sources": [
+          14
+        ],
+        "status": "✅",
+        "score": 0.4770136469483504,
+        "reason": "supported"
+      }
+    ],
+    "objective": [
+      {
+        "text": "Temperature: 38.3 degrees",
+        "sources": [
+          17
+        ],
+        "status": "✅",
+        "score": 0.7125135818555404,
+        "reason": "supported"
+      },
+      {
+        "text": "Tonsils swollen and white pus on both sides",
+        "sources": [
+          18
+        ],
+        "status": "✅",
+        "score": 0.8574405482126256,
+        "reason": "supported"
+      },
+      {
+        "text": "Glands in front of neck swollen and tender",
+        "sources": [
+          19
+        ],
+        "status": "✅",
+        "score": 0.8954573633814475,
+        "reason": "supported"
+      }
+    ],
+    "assessment": [
+      {
+        "text": "Bacterial tonsillitis; likely need antibiotics due to penicillin allergy",
+        "sources": [
+          21
+        ],
+        "status": "✅",
+        "score": 0.6756304535126696,
+        "reason": "supported"
+      }
+    ],
+    "plan": [
+      {
+        "text": "Clarithromycin 500mg twice daily for 5 days (due to penicillin allergy)",
+        "sources": [
+          23
+        ],
+        "status": "❌",
+        "score": 0.8331387372639415,
+        "reason": "number 500 not in cited lines"
+      },
+      {
+        "text": "Continue paracetamol/ibuprofen for pain and fever, drink plenty of fluids",
+        "sources": [
+          24
+        ],
+        "status": "✅",
+        "score": 0.9598218857242771,
+        "reason": "supported"
+      },
+      {
+        "text": "Urgent attention if swallowing difficulties, severe pain or breathing issues; follow-up in a week if not improving",
+        "sources": [
+          25
+        ],
+        "status": "✅",
+        "score": 0.6158428716439497,
+        "reason": "supported"
+      }
+    ]
+  },
+  "tally": {
+    "✅": 8,
+    "⚠️": 0,
+    "❌": 1
+  }
+}

@@ -1,0 +1,32 @@
+PATIENT_ID: P001
+PATIENT_NAME: Sarah Whitfield (fictional)
+DATE: 2026-10-14
+TYPE: Face-to-face GP appointment
+---
+DOCTOR: Hello, come in and take a seat. Can I just check your full name and date of birth?
+PATIENT: Sarah Whitfield, 3rd of May 1994. My NHS number is 943 476 5919 if you need it.
+DOCTOR: Thanks Sarah. What can I do for you today?
+PATIENT: Hi. I've had a really sore throat for about four days now, and it's getting worse rather than better.
+DOCTOR: I'm sorry to hear that. Is it painful to swallow?
+PATIENT: Yes, very. I can barely eat anything solid. Soup and ice cream mostly.
+DOCTOR: Have you had a temperature at home?
+PATIENT: I think so. I've been feeling hot and shivery, especially at night.
+DOCTOR: Any cough or runny nose?
+PATIENT: No cough at all. My nose is fine.
+DOCTOR: Any rash, earache, or difficulty breathing?
+PATIENT: No, none of those.
+DOCTOR: Are you taking any regular medications?
+PATIENT: Just the contraceptive pill. And I've been taking paracetamol for the throat.
+DOCTOR: Do you have any allergies to medications?
+PATIENT: Yes, I'm allergic to penicillin. I came out in a rash with it as a child.
+DOCTOR: Thank you, that's important. Let me have a look. Your temperature today is 38.3 degrees.
+DOCTOR: Your tonsils are quite swollen and there's some white pus on both sides.
+DOCTOR: The glands in the front of your neck are swollen and tender as well.
+DOCTOR: Your chest sounds clear.
+DOCTOR: This looks like tonsillitis, and with the fever, the pus and no cough, it's likely to be bacterial.
+PATIENT: Will I need antibiotics?
+DOCTOR: In this case I think antibiotics are reasonable. Because of your penicillin allergy, I'll prescribe clarithromycin instead, twice a day for five days.
+DOCTOR: Keep taking paracetamol or ibuprofen for the pain and fever, and drink plenty of fluids.
+DOCTOR: If you find you can't swallow fluids, the pain becomes one-sided and severe, or you have any trouble breathing, you must get seen urgently.
+DOCTOR: If you're not improving after a week, please book another appointment.
+PATIENT: Okay, thank you so much.

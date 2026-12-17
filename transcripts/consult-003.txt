@@ -1,0 +1,31 @@
+PATIENT_ID: P001
+PATIENT_NAME: Sarah Whitfield (fictional)
+DATE: 2026-11-25
+TYPE: Face-to-face GP appointment
+---
+DOCTOR: Hello again, Ms Whitfield. I see you were in last month with tonsillitis. How did that go?
+PATIENT: The throat got better after the antibiotics, thanks. But now I've got this cough that won't shift.
+DOCTOR: How long have you had the cough?
+PATIENT: About three weeks. It started with a cold.
+DOCTOR: Are you bringing anything up when you cough?
+PATIENT: A little bit of clear phlegm in the mornings. Nothing coloured.
+DOCTOR: Have you coughed up any blood?
+PATIENT: No, never.
+DOCTOR: Any shortness of breath, wheezing, or chest pain?
+PATIENT: I get a bit wheezy at night sometimes, but no chest pain.
+DOCTOR: Any fevers, night sweats, or weight loss?
+PATIENT: No fevers now. No sweats or weight loss.
+DOCTOR: Do you smoke?
+PATIENT: No, I've never smoked.
+DOCTOR: Still just on the contraceptive pill?
+PATIENT: Yes, that's all.
+DOCTOR: And still allergic to penicillin, I assume.
+PATIENT: Yes, that hasn't changed.
+DOCTOR: Let me examine you. Your temperature is normal today at 36.8.
+DOCTOR: Your oxygen level is 98 percent, which is good.
+DOCTOR: I can hear a very faint wheeze at the end of breathing out, but no crackles.
+DOCTOR: This is most likely a post-viral cough, where the airways stay irritated after a cold. It can last up to eight weeks.
+DOCTOR: Because of the wheeze, I'd like you to try a blue reliever inhaler, salbutamol, two puffs when needed.
+DOCTOR: I'll ask the nurse to show you how to use it properly before you leave.
+DOCTOR: If the cough isn't better in four weeks, or you cough up blood, get breathless, or lose weight, come back and we'll arrange a chest X-ray.
+PATIENT: That's reassuring, thanks.

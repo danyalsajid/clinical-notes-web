@@ -1,0 +1,208 @@
+{
+  "meta": {
+    "PATIENT_ID": "P001",
+    "DATE": "2026-10-14",
+    "TYPE": "Face-to-face GP appointment"
+  },
+  "transcript": [
+    {
+      "id": 1,
+      "speaker": "DOCTOR",
+      "text": "Hello, come in and take a seat. Can I just check your full name and date of birth?"
+    },
+    {
+      "id": 2,
+      "speaker": "PATIENT",
+      "text": "[PERSON_1], [DATE_1]. My NHS number is [UK_NHS_1] if you need it."
+    },
+    {
+      "id": 3,
+      "speaker": "DOCTOR",
+      "text": "Thanks [PERSON_2]. What can I do for you today?"
+    },
+    {
+      "id": 4,
+      "speaker": "PATIENT",
+      "text": "Hi. I've had a really sore throat for about four days now, and it's getting worse rather than better."
+    },
+    {
+      "id": 5,
+      "speaker": "DOCTOR",
+      "text": "I'm sorry to hear that. Is it painful to swallow?"
+    },
+    {
+      "id": 6,
+      "speaker": "PATIENT",
+      "text": "Yes, very. I can barely eat anything solid. Soup and ice cream mostly."
+    },
+    {
+      "id": 7,
+      "speaker": "DOCTOR",
+      "text": "Have you had a temperature at home?"
+    },
+    {
+      "id": 8,
+      "speaker": "PATIENT",
+      "text": "I think so. I've been feeling hot and shivery, especially at night."
+    },
+    {
+      "id": 9,
+      "speaker": "DOCTOR",
+      "text": "Any cough or runny nose?"
+    },
+    {
+      "id": 10,
+      "speaker": "PATIENT",
+      "text": "No cough at all. My nose is fine."
+    },
+    {
+      "id": 11,
+      "speaker": "DOCTOR",
+      "text": "Any rash, earache, or difficulty breathing?"
+    },
+    {
+      "id": 12,
+      "speaker": "PATIENT",
+      "text": "No, none of those."
+    },
+    {
+      "id": 13,
+      "speaker": "DOCTOR",
+      "text": "Are you taking any regular medications?"
+    },
+    {
+      "id": 14,
+      "speaker": "PATIENT",
+      "text": "Just the contraceptive pill. And I've been taking paracetamol for the throat."
+    },
+    {
+      "id": 15,
+      "speaker": "DOCTOR",
+      "text": "Do you have any allergies to medications?"
+    },
+    {
+      "id": 16,
+      "speaker": "PATIENT",
+      "text": "Yes, I'm allergic to penicillin. I came out in a rash with it as a child."
+    },
+    {
+      "id": 17,
+      "speaker": "DOCTOR",
+      "text": "Thank you, that's important. Let me have a look. Your temperature today is 38.3 degrees."
+    },
+    {
+      "id": 18,
+      "speaker": "DOCTOR",
+      "text": "Your tonsils are quite swollen and there's some white pus on both sides."
+    },
+    {
+      "id": 19,
+      "speaker": "DOCTOR",
+      "text": "The glands in the front of your neck are swollen and tender as well."
+    },
+    {
+      "id": 20,
+      "speaker": "DOCTOR",
+      "text": "Your chest sounds clear."
+    },
+    {
+      "id": 21,
+      "speaker": "DOCTOR",
+      "text": "This looks like tonsillitis, and with the fever, the pus and no cough, it's likely to be bacterial."
+    },
+    {
+      "id": 22,
+      "speaker": "PATIENT",
+      "text": "Will I need antibiotics?"
+    },
+    {
+      "id": 23,
+      "speaker": "DOCTOR",
+      "text": "In this case I think antibiotics are reasonable. Because of your penicillin allergy, I'll prescribe clarithromycin instead, twice a day for five days."
+    },
+    {
+      "id": 24,
+      "speaker": "DOCTOR",
+      "text": "Keep taking paracetamol or ibuprofen for the pain and fever, and drink plenty of fluids."
+    },
+    {
+      "id": 25,
+      "speaker": "DOCTOR",
+      "text": "If you find you can't swallow fluids, the pain becomes one-sided and severe, or you have any trouble breathing, you must get seen urgently."
+    },
+    {
+      "id": 26,
+      "speaker": "DOCTOR",
+      "text": "If you're not improving after a week, please book another appointment."
+    },
+    {
+      "id": 27,
+      "speaker": "PATIENT",
+      "text": "Okay, thank you so much."
+    }
+  ],
+  "note": {
+    "subjective": [
+      {
+        "text": "Sore throat for 4 days; worsening",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "text": "No past medical history; regular medications (contraceptive pill); no known allergies (penicillin allergy noted)",
+        "sources": [
+          14
+        ]
+      }
+    ],
+    "objective": [
+      {
+        "text": "Temperature: 38.3 degrees",
+        "sources": [
+          17
+        ]
+      },
+      {
+        "text": "Tonsils swollen and white pus on both sides",
+        "sources": [
+          18
+        ]
+      },
+      {
+        "text": "Glands in front of neck swollen and tender",
+        "sources": [
+          19
+        ]
+      }
+    ],
+    "assessment": [
+      {
+        "text": "Bacterial tonsillitis; likely need antibiotics due to penicillin allergy",
+        "sources": [
+          21
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "text": "Clarithromycin 500mg twice daily for 5 days (due to penicillin allergy)",
+        "sources": [
+          23
+        ]
+      },
+      {
+        "text": "Continue paracetamol/ibuprofen for pain and fever, drink plenty of fluids",
+        "sources": [
+          24
+        ]
+      },
+      {
+        "text": "Urgent attention if swallowing difficulties, severe pain or breathing issues; follow-up in a week if not improving",
+        "sources": [
+          25
+        ]
+      }
+    ]
+  }
+}

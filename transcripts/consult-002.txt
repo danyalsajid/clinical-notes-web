@@ -1,0 +1,34 @@
+PATIENT_ID: P002
+PATIENT_NAME: Margaret Okoye (fictional)
+DATE: 2026-10-21
+TYPE: Telephone consultation
+---
+DOCTOR: Good morning, it's the GP calling. Is that Mrs Okoye?
+PATIENT: Yes, speaking. Thanks for calling back.
+DOCTOR: Before we start, can you confirm your date of birth and first line of your address?
+PATIENT: 12/03/1968, and it's 14 Elm Grove, LS6 2AB.
+DOCTOR: Thank you. And is 07700 900461 still the best number to reach you?
+PATIENT: Yes, that's my mobile.
+DOCTOR: How can I help today?
+PATIENT: I've been going to the toilet constantly since Sunday, and it really stings when I pass water.
+DOCTOR: That sounds uncomfortable. Have you noticed any blood in your urine?
+PATIENT: No blood. It's a bit cloudy and smells stronger than usual though.
+DOCTOR: Any pain in your back or sides, or have you felt feverish?
+PATIENT: No back pain. I don't think I've had a fever.
+DOCTOR: Any nausea or vomiting?
+PATIENT: No, I'm eating and drinking normally.
+DOCTOR: Have you had anything like this before?
+PATIENT: Once, about two years ago. My husband Daniel drove me to the walk-in centre and antibiotics cleared it up quickly.
+DOCTOR: Is there any chance you could be pregnant?
+PATIENT: No, I went through the menopause a few years ago. I'm 58.
+DOCTOR: Do you take any regular medicines?
+PATIENT: Amlodipine for my blood pressure, that's all.
+DOCTOR: And any allergies?
+PATIENT: No allergies that I know of.
+DOCTOR: Since this is a phone call I can't examine you, but your symptoms sound like a simple urine infection.
+DOCTOR: I'd like you to drop a urine sample at the surgery today so we can send it to the lab.
+DOCTOR: I'll also send a prescription for nitrofurantoin to your usual pharmacy. Take it for three days.
+DOCTOR: Drink plenty of water, and you can take paracetamol for the discomfort.
+DOCTOR: If you develop a high temperature, pain in your back or sides, or start vomiting, please call us straight away or contact 111.
+DOCTOR: We'll ring you if the urine result shows the antibiotic needs changing.
+PATIENT: Lovely, thank you doctor.

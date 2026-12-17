@@ -1,0 +1,13 @@
+# .dockerignore — files Docker must NOT copy into the image (like .gitignore, but for Docker).
+
+# Re-identification keys link placeholders to real people: never bake them into an image.
+# The app still reads them at runtime through the ./keys volume in compose.yaml.
+keys
+
+# Installed inside the image by "npm ci" (for Linux); the Mac's copy would overwrite it
+node_modules
+
+# Secrets and things the app doesn't need
+.env
+.git
+eval-results

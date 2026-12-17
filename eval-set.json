@@ -1,0 +1,67 @@
+[
+  {
+    "patient": "P001",
+    "question": "Is this patient allergic to anything?",
+    "evidence": [{ "consult": "consult-001", "line": 16 }, { "consult": "consult-003", "line": 17 }],
+    "answerContains": ["penicillin"]
+  },
+  {
+    "patient": "P001",
+    "question": "What antibiotic was prescribed for the sore throat?",
+    "evidence": [{ "consult": "consult-001", "line": 23 }],
+    "answerContains": ["clarithromycin"]
+  },
+  {
+    "patient": "P001",
+    "question": "How long has the current cough lasted?",
+    "evidence": [{ "consult": "consult-003", "line": 4 }],
+    "answerContains": ["three weeks", "3 weeks"]
+  },
+  {
+    "patient": "P001",
+    "question": "Does the patient smoke?",
+    "evidence": [{ "consult": "consult-003", "line": 14 }],
+    "answerContains": ["never", "non-smoker", "does not smoke", "doesn't smoke"]
+  },
+  {
+    "patient": "P001",
+    "question": "What inhaler was prescribed?",
+    "evidence": [{ "consult": "consult-003", "line": 23 }],
+    "answerContains": ["salbutamol"]
+  },
+  {
+    "patient": "P001",
+    "question": "What was the patient's temperature at the tonsillitis visit?",
+    "evidence": [{ "consult": "consult-001", "line": 17 }],
+    "answerContains": ["38.3"]
+  },
+  {
+    "patient": "P002",
+    "question": "What antibiotic was prescribed?",
+    "evidence": [{ "consult": "consult-002", "line": 25 }],
+    "answerContains": ["nitrofurantoin"]
+  },
+  {
+    "patient": "P002",
+    "question": "What regular medication does the patient take?",
+    "evidence": [{ "consult": "consult-002", "line": 20 }],
+    "answerContains": ["amlodipine"]
+  },
+  {
+    "patient": "P002",
+    "question": "Has the patient had a urine infection before?",
+    "evidence": [{ "consult": "consult-002", "line": 16 }],
+    "answerContains": ["two years", "2 years", "once"]
+  },
+  {
+    "patient": "P002",
+    "question": "Has this patient had a cough?",
+    "expectNotFound": true
+  },
+  {
+    "patient": "P001",
+    "question": "What antibiotic was prescribed for the urine infection?",
+    "expectNotFound": true,
+    "answerMustNotContain": ["nitrofurantoin"]
+  }
+]

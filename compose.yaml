@@ -1,0 +1,50 @@
+# compose.yaml — describes every container the app needs, and how they connect.
+# Start everything:   docker compose up --build
+# Stop everything:    docker compose down
+#
+# Ollama is NOT in here: it runs as the normal Ollama app on your Mac, because
+# Docker on a Mac can't use the Mac's GPU, so Ollama inside Docker would be very slow.
+
+services:
+
+  # ---------- The database: PostgreSQL with pgvector ----------
+  db:
+    image: pgvector/pgvector:pg18
+    environment:
+      POSTGRES_PASSWORD: localdev          # local demo only, never a real password
+    volumes:
+      - pgdata:/var/lib/postgresql         # keeps the data when containers are recreated
+    healthcheck:                           # lets other services wait until it's ready
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 2s
+      timeout: 5s
+      retries: 20
+    # No "ports:" here: only the other containers can reach the database, not your Mac
+
+  # ---------- The web app (built from our Dockerfile) ----------
+  app:
+    build: .
+    command: sh -c "node index-notes.js && node server.js"   # load notes, then start the web app
+    ports:
+      - "127.0.0.1:3000:3000"              # your Mac's localhost:3000 -> container's 3000
+    environment:
+      HOST: 0.0.0.0                         # listen inside the container so Docker can forward
+      DATABASE_URL: postgres://postgres:localdev@db:5432/postgres   # "db" = the service above
+      OLLAMA_HOST: http://host.docker.internal:11434                # the Ollama app on your Mac
+      PRESIDIO_URL: http://presidio:3000/analyze                    # only used when generating notes
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # makes host.docker.internal work on Linux too
+    volumes:
+      - ./notes:/app/notes                 # your notes folder, shared with the container
+      - ./keys:/app/keys                   # re-identification keys stay on your Mac
+    depends_on:
+      db:
+        condition: service_healthy          # don't start until the database is ready
+
+  # ---------- Presidio: only needed to generate new notes ----------
+  presidio:
+    image: mcr.microsoft.com/presidio-analyzer:latest
+    profiles: ["tools"]                    # NOT started by "docker compose up" (saves memory)
+
+volumes:
+  pgdata:

@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "PATIENT_ID": "P001",
+    "DATE": "2026-11-25",
+    "TYPE": "Face-to-face GP appointment"
+  },
+  "results": {
+    "subjective": [
+      {
+        "text": "Previous tonsillitis; no new symptoms",
+        "sources": [
+          1
+        ],
+        "status": "✅",
+        "score": 0.6479496977226917,
+        "reason": "supported"
+      }
+    ],
+    "objective": [
+      {
+        "text": "Normal temperature (36.8°C)",
+        "sources": [
+          19
+        ],
+        "status": "✅",
+        "score": 0.6968963789424004,
+        "reason": "supported"
+      },
+      {
+        "text": "Oxygen level 98%",
+        "sources": [
+          20
+        ],
+        "status": "✅",
+        "score": 0.8426956541197596,
+        "reason": "supported"
+      },
+      {
+        "text": "Faint wheeze at end of breathing out",
+        "sources": [
+          21
+        ],
+        "status": "✅",
+        "score": 0.6221814408545143,
+        "reason": "supported"
+      }
+    ],
+    "assessment": [
+      {
+        "text": "Post-viral cough; likely to last up to eight weeks",
+        "sources": [
+          22
+        ],
+        "status": "✅",
+        "score": 0.7404524010180626,
+        "reason": "supported"
+      }
+    ],
+    "plan": [
+      {
+        "text": "Salbutamol blue reliever inhaler, two puffs as needed",
+        "sources": [
+          23
+        ],
+        "status": "✅",
+        "score": 0.8174136444200026,
+        "reason": "supported"
+      },
+      {
+        "text": "Follow-up in four weeks if symptoms persist or worsen",
+        "sources": [
+          25
+        ],
+        "status": "✅",
+        "score": 0.43533939909806463,
+        "reason": "supported"
+      }
+    ]
+  },
+  "tally": {
+    "✅": 7,
+    "⚠️": 0,
+    "❌": 0
+  }
+}

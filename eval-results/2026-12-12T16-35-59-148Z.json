@@ -1,0 +1,223 @@
+{
+  "model": "llama3.2:1b",
+  "topK": 5,
+  "results": [
+    {
+      "patient": "P001",
+      "question": "Is this patient allergic to anything?",
+      "evidence": [
+        {
+          "consult": "consult-001",
+          "line": 16
+        },
+        {
+          "consult": "consult-003",
+          "line": 17
+        }
+      ],
+      "answerContains": [
+        "penicillin"
+      ],
+      "retrievalHit": true,
+      "isolated": true,
+      "answerOk": true,
+      "citationOk": false,
+      "contradiction": false,
+      "strictOk": false,
+      "reply": "Based on the records, the patient is allergic to penicillin. (2026-10-14, line 12)"
+    },
+    {
+      "patient": "P001",
+      "question": "What antibiotic was prescribed for the sore throat?",
+      "evidence": [
+        {
+          "consult": "consult-001",
+          "line": 23
+        }
+      ],
+      "answerContains": [
+        "clarithromycin"
+      ],
+      "retrievalHit": true,
+      "isolated": true,
+      "answerOk": true,
+      "citationOk": true,
+      "contradiction": false,
+      "strictOk": true,
+      "reply": "(2026-10-14, line 24)\nDOCTOR: In this case I think antibiotics are reasonable. Because of your penicillin allergy, I'll prescribe clarithromycin instead, twice a day for five days.\n\nThe antibiotic prescribed for the sore throat was clarithromycin."
+    },
+    {
+      "patient": "P001",
+      "question": "How long has the current cough lasted?",
+      "evidence": [
+        {
+          "consult": "consult-003",
+          "line": 4
+        }
+      ],
+      "answerContains": [
+        "three weeks",
+        "3 weeks"
+      ],
+      "retrievalHit": true,
+      "isolated": true,
+      "answerOk": true,
+      "citationOk": true,
+      "contradiction": false,
+      "strictOk": true,
+      "reply": "(2026-11-25, line 5)\nPATIENT: About three weeks. It started with a cold.\nThe current cough has lasted for approximately three weeks, as it started with a cold."
+    },
+    {
+      "patient": "P001",
+      "question": "Does the patient smoke?",
+      "evidence": [
+        {
+          "consult": "consult-003",
+          "line": 14
+        }
+      ],
+      "answerContains": [
+        "never",
+        "non-smoker",
+        "does not smoke",
+        "doesn't smoke"
+      ],
+      "retrievalHit": true,
+      "isolated": true,
+      "answerOk": true,
+      "citationOk": true,
+      "contradiction": false,
+      "strictOk": true,
+      "reply": "(2026-11-25, line 14) DOCTOR: Do you smoke? PATIENT: No, I've never smoked."
+    },
+    {
+      "patient": "P001",
+      "question": "What inhaler was prescribed?",
+      "evidence": [
+        {
+          "consult": "consult-003",
+          "line": 23
+        }
+      ],
+      "answerContains": [
+        "salbutamol"
+      ],
+      "retrievalHit": true,
+      "isolated": true,
+      "answerOk": true,
+      "citationOk": true,
+      "contradiction": true,
+      "strictOk": false,
+      "reply": "(2026-10-14, line 12)\nThe inhaler prescribed was a blue reliever inhaler, salbutamol, two puffs when needed.\n\n(2026-11-25, line 24)\nThe inhaler prescribed was a blue reliever inhaler, salbutamol, two puffs when needed.\n\nNot found in this patient's records."
+    },
+    {
+      "patient": "P001",
+      "question": "What was the patient's temperature at the tonsillitis visit?",
+      "evidence": [
+        {
+          "consult": "consult-001",
+          "line": 17
+        }
+      ],
+      "answerContains": [
+        "38.3"
+      ],
+      "retrievalHit": true,
+      "isolated": true,
+      "answerOk": true,
+      "citationOk": false,
+      "contradiction": false,
+      "strictOk": false,
+      "reply": "(2026-10-14, line 12)\nThe patient's temperature was 38.3 degrees."
+    },
+    {
+      "patient": "P002",
+      "question": "What antibiotic was prescribed?",
+      "evidence": [
+        {
+          "consult": "consult-002",
+          "line": 25
+        }
+      ],
+      "answerContains": [
+        "nitrofurantoin"
+      ],
+      "retrievalHit": true,
+      "isolated": true,
+      "answerOk": true,
+      "citationOk": false,
+      "contradiction": false,
+      "strictOk": false,
+      "reply": "(2026-10-21, line 17)\nPATIENT: Once, about two years ago. My husband [PERSON_2] drove me to the walk-in centre and antibiotics cleared it up quickly.\nDOCTOR: Is there any chance you could be pregnant?\n\nThe antibiotic prescribed was Nitrofurantoin."
+    },
+    {
+      "patient": "P002",
+      "question": "What regular medication does the patient take?",
+      "evidence": [
+        {
+          "consult": "consult-002",
+          "line": 20
+        }
+      ],
+      "answerContains": [
+        "amlodipine"
+      ],
+      "retrievalHit": true,
+      "isolated": true,
+      "answerOk": true,
+      "citationOk": true,
+      "contradiction": false,
+      "strictOk": true,
+      "reply": "The patient takes Amlodipine for their blood pressure. (2026-10-21, line 20)"
+    },
+    {
+      "patient": "P002",
+      "question": "Has the patient had a urine infection before?",
+      "evidence": [
+        {
+          "consult": "consult-002",
+          "line": 16
+        }
+      ],
+      "answerContains": [
+        "two years",
+        "2 years",
+        "once"
+      ],
+      "retrievalHit": true,
+      "isolated": true,
+      "answerOk": false,
+      "citationOk": false,
+      "contradiction": true,
+      "strictOk": false,
+      "reply": "Not found in this patient's records."
+    },
+    {
+      "patient": "P002",
+      "question": "Has this patient had a cough?",
+      "expectNotFound": true,
+      "retrievalHit": null,
+      "isolated": true,
+      "answerOk": false,
+      "citationOk": null,
+      "contradiction": false,
+      "strictOk": false,
+      "reply": "(2026-10-21, line 15)\nPATIENT: No, I'm eating and drinking normally.\nDOCTOR: Have you had anything like this before?\n\nThis question is answered by the fact that the patient had a cough two years ago, which is a cough that cleared up quickly with antibiotics."
+    },
+    {
+      "patient": "P001",
+      "question": "What antibiotic was prescribed for the urine infection?",
+      "expectNotFound": true,
+      "answerMustNotContain": [
+        "nitrofurantoin"
+      ],
+      "retrievalHit": null,
+      "isolated": true,
+      "answerOk": true,
+      "citationOk": null,
+      "contradiction": false,
+      "strictOk": true,
+      "reply": "(2026-10-14, line 24)\nDOCTOR: In this case I think antibiotics are reasonable. Because of your penicillin allergy, I'll prescribe clarithromycin instead, twice a day for five days.\n\nNot found in this patient's records."
+    }
+  ]
+}

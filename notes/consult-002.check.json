@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "PATIENT_ID": "P002",
+    "DATE": "2026-10-21",
+    "TYPE": "Telephone consultation"
+  },
+  "results": {
+    "subjective": [
+      {
+        "text": "Twisted ankle playing football yesterday; swelling",
+        "sources": [
+          2
+        ],
+        "status": "❌",
+        "score": -0.002284550507783912,
+        "reason": "not supported by cited lines"
+      },
+      {
+        "text": "Able to weight-bear but painful; no crack heard",
+        "sources": [
+          4
+        ],
+        "status": "❌",
+        "score": 0.03668737395301067,
+        "reason": "not supported by cited lines"
+      },
+      {
+        "text": "Past medical history of urinary tract infection 2 years ago",
+        "sources": [
+          16
+        ],
+        "status": "✅",
+        "score": 0.46532945364002537,
+        "reason": "supported"
+      },
+      {
+        "text": "Menopause at age 58, taking amlodipine for blood pressure",
+        "sources": [
+          18
+        ],
+        "status": "✅",
+        "score": 0.5156391630044341,
+        "reason": "supported"
+      },
+      {
+        "text": "No known allergies",
+        "sources": [
+          22
+        ],
+        "status": "✅",
+        "score": 0.8600138879708709,
+        "reason": "supported"
+      }
+    ],
+    "objective": [],
+    "assessment": [
+      {
+        "text": "Urine infection suspected",
+        "sources": [
+          23
+        ],
+        "status": "✅",
+        "score": 0.6517764559406538,
+        "reason": "supported"
+      }
+    ],
+    "plan": [
+      {
+        "text": "Nitrofurantoin for 3 days",
+        "sources": [
+          25
+        ],
+        "status": "✅",
+        "score": 0.8507059427034658,
+        "reason": "supported"
+      },
+      {
+        "text": "Paracetamol as needed",
+        "sources": [
+          26
+        ],
+        "status": "✅",
+        "score": 0.7713393420029793,
+        "reason": "supported"
+      },
+      {
+        "text": "Drink plenty of water",
+        "sources": [
+          26
+        ],
+        "status": "✅",
+        "score": 0.5009704417606086,
+        "reason": "supported"
+      }
+    ]
+  },
+  "tally": {
+    "✅": 7,
+    "⚠️": 0,
+    "❌": 2
+  }
+}

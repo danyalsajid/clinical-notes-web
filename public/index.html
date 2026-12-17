@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Clinical Notes Assistant (prototype)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; color: #1f2933; background: #f5f7fa; }
+    header { padding: 14px 24px; background: #fff; border-bottom: 1px solid #e4e7eb; }
+    header h1 { margin: 0; font-size: 20px; }
+    header p { margin: 4px 0 0; font-size: 13px; color: #616e7c; }
+    main { display: grid; grid-template-columns: 220px 1fr 1fr; gap: 16px; padding: 16px 24px; }
+    section { background: #fff; border: 1px solid #e4e7eb; border-radius: 8px; padding: 14px; }
+    h2 { font-size: 15px; margin: 0 0 10px; }
+    h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: #616e7c; margin: 14px 0 6px; }
+    .consult { padding: 8px; border-radius: 6px; cursor: pointer; font-size: 14px; }
+    .consult:hover { background: #f0f4f8; }
+    .consult.active { background: #e3f2fd; }
+    .consult small { display: block; color: #616e7c; }
+    .point { padding: 6px 8px; border-radius: 6px; cursor: pointer; font-size: 14px; }
+    .point:hover { background: #f0f4f8; }
+    .point.active { background: #fff3c4; }
+    .point small { display: block; color: #616e7c; font-size: 12px; }
+    .transcript { max-height: 70vh; overflow-y: auto; font-size: 14px; }
+    .line { padding: 4px 6px; border-radius: 4px; }
+    .line b { display: inline-block; width: 28px; color: #9aa5b1; font-weight: normal; }
+    .line.highlight { background: #fff3c4; }
+    .tally { font-size: 13px; color: #616e7c; }
+    .ask { grid-column: 1 / -1; }
+    .ask form { display: flex; gap: 8px; }
+    .ask input { padding: 8px; border: 1px solid #cbd2d9; border-radius: 6px; font-size: 14px; }
+    .ask input[name=question] { flex: 1; }
+    .ask button { padding: 8px 16px; border: 0; border-radius: 6px; background: #2563eb; color: #fff; cursor: pointer; }
+    .answer { margin-top: 12px; padding: 10px; background: #f0f4f8; border-radius: 6px; }
+    .record { font-size: 13px; color: #3e4c59; margin: 4px 0; }
+    .muted { color: #9aa5b1; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Clinical Notes Assistant</h1>
+    <p>Prototype using fictional data. Personal details are pseudonymised. Every AI note must be reviewed by a clinician.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Consultations</h2>
+      <div id="consults" class="muted">Loading…</div>
+    </section>
+
+    <section>
+      <h2>SOAP note <span id="tally" class="tally"></span></h2>
+      <div id="note" class="muted">Choose a consultation.</div>
+    </section>
+
+    <section>
+      <h2>Transcript</h2>
+      <div id="transcript" class="transcript muted">Click a note point to see where it came from.</div>
+    </section>
+
+    <section class="ask">
+      <h2>Ask about this patient</h2>
+      <form id="ask-form">
+        <input name="patientId" placeholder="P001" size="6" required>
+        <input name="question" placeholder="e.g. Is this patient allergic to anything?" required>
+        <button>Ask</button>
+      </form>
+      <div id="answer"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
